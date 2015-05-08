@@ -8,3 +8,4 @@
 * El usuario debe tener registro de todos los proveedores.
 * El usuario debe tener registro de todas las ordenes de compra.
 * El usuario debe tener registro de todos los logeos.
+* El usuario podra eliminar o agregar productos.
