@@ -12,5 +12,6 @@
 * El usuario podra eliminar o agregar proveedores.
 * El usuario podra eliminar o agregar productos.
 * El usuario podra eliminar o agregar ordenes de compra.
+* El usuario debe tener una interfaz simple e intuitiva
 
 
