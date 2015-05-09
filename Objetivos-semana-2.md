@@ -5,9 +5,9 @@
    * Viernes 01: Programar tareas para la semana 3.
 
 3. Tareas para esta semana:
-* -Poder terminar la instalación completa de cakephp.
-* -Integrar cakephp con apache2 en ubuntu.
-* -Integrar cakephp con postgres.
-* -Instalar pgAdmin y configurarlo correctamente.
-* -Integrar un plugin de test, es este caso DebugKit.
-* -Crear cada persona su tabla correspondiente.
+   * Poder terminar la instalación completa de cakephp.
+   * Integrar cakephp con apache2 en ubuntu.
+   * Integrar cakephp con postgres.
+   * Instalar pgAdmin y configurarlo correctamente.
+   * Integrar un plugin de test, es este caso DebugKit.
+   * Crear cada persona su tabla correspondiente.
