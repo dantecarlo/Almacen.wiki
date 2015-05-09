@@ -6,6 +6,7 @@
 * Crear relacion entre tablas en cakephp.
 * Modelar la base de datos.
 * El grupo desarrollador debe crear los diferentes modelos dentro del proyecto en el framework.
+* Agregar MVC para cada modulo.
 * El usuario debe tener registro de todos los productos.
 * El usuario debe tener registro de todos los proveedores.
 * El usuario debe tener registro de todas las ordenes de compra.
