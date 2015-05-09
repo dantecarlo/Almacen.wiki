@@ -7,19 +7,19 @@
 
 
 ## Purchase_orders
-* id_products
-* id_provider
-* date
-* num_bill
-* id
+* id_products [integer]
+* id_provider [integer]
+* date [date]
+* num_bill [integer]
+* id [serial]
 
 
 ## Provider (Relacion con tabla local)
-* id
-* id_local
-* name
-* address
-* ruc
+* id [serial]
+* id_local [integer]
+* name [varchar]
+* address [varchar]
+* ruc [integer]
 
 ## Login(Relacion con tabla empleado)
 * id_employee
