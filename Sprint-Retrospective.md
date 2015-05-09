@@ -5,6 +5,7 @@ Qué cosas han funcionado bien:
 Que hay que mejorar.
  * Terminar todas las tareas asignadas
  * Cumplir con los tiempo.
+ * Establecer un mejor cronograma de entregas para terminar las tareas a tiempo.
 
 Qué ha aprendido:
  * Mejoramos la habilidad de manejar github, resolviendo problemas de merge.
