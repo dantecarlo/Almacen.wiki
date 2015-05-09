@@ -1,9 +1,9 @@
 ## Product(Relacion con tabla local)
-* name
-* id_local
-* id_order
-* amount
-* id
+* name [varchar]
+* id_local [integer]
+* id_order [integer]
+* amount [integer]
+* id [serial]
 
 
 ## Purchase_orders
@@ -22,7 +22,7 @@
 * ruc [integer]
 
 ## Login(Relacion con tabla empleado)
-* id_employee
-* user
-* password
-* id
+* id_employee [integer]
+* user [varchar]
+* password [password]
+* id [serial]
