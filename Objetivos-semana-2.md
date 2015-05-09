@@ -10,4 +10,4 @@
    * Integrar cakephp con postgres.
    * Instalar pgAdmin y configurarlo correctamente.
    * Integrar un plugin de test, es este caso DebugKit.
-   * Crear cada persona su tabla correspondiente.
+ 
