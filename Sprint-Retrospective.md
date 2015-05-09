@@ -1,5 +1,5 @@
 Qué cosas han funcionado bien:
- * 
+ * La performance del grupo mejoró
 
 
 Que hay que mejorar.
