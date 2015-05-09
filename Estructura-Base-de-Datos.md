@@ -1,4 +1,4 @@
-## Product(Relation local table)
+## Product (Relation local table)
 * name [varchar]
 * id_local [integer]
 * id_order [integer]
@@ -22,7 +22,7 @@
 * ruc [integer]
 
 
-## Login(Relation employee table)
+## Login (Relation employee table)
 * id_employee [integer]
 * user [varchar]
 * password [password]
