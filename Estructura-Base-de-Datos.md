@@ -1,28 +1,28 @@
-## Producto(Relacion con tabla local)
-* id_producto
-* nombre
+## Product(Relacion con tabla local)
+* name
 * id_local
-* id_orden
-* cantidad
+* id_order
+* amount
+* id
 
 
-## Orden de compra
-* id_compra
-* id_producto
-* id_proveedor
-* fecha
-* num_factura
+## Purchase_orders
+* id_products
+* id_provider
+* date
+* num_bill
+* id
 
 
-## Proveedor(Relacion con tabla local)
-* id_proveedor
+## Provider (Relacion con tabla local)
+* id
 * id_local
-* nombre
-* direccion
-* RUC
+* name
+* address
+* ruc
 
 ## Login(Relacion con tabla empleado)
-* id_login
-* id_empleado
-* usuario
-* contraseña
+* id_employee
+* user
+* password
+* id
