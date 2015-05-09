@@ -3,7 +3,8 @@
 * El grupo desarrollador debe aprender a utilizar el framework
 * El grupo desarrollador debe realizar las conectar el SGBD con el framework.
 * El grupo desarrollador debe definir los modulos a utilizar y crear una base de datos.
-* Crear relacion entre tablas en cakephp
+* Crear relacion entre tablas en cakephp.
+* Modelar la base de datos.
 * El grupo desarrollador debe crear los diferentes modelos dentro del proyecto en el framework.
 * El usuario debe tener registro de todos los productos.
 * El usuario debe tener registro de todos los proveedores.
