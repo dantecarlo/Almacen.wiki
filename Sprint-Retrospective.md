@@ -3,7 +3,7 @@ Qué cosas han funcionado bien:
 
 
 Que hay que mejorar.
- * Terminar todas las tareas asignadas}
+ * Terminar todas las tareas asignadas
  * Cumplir con los tiempo.
 
 Qué ha aprendido:
