@@ -12,7 +12,7 @@
 * date [date]
 * num_bill [integer]
 * id [serial]
-
+* num_po [integer]
 
 ## Provider (Relation local table)
 * id [serial]
