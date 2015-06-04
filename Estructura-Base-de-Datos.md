@@ -4,7 +4,8 @@
 * order_id [integer]
 * amount [integer]
 * id [serial]
-
+* modifiet
+*datatime
 
 ## Purchase_orders
 * products_id [integer]
@@ -13,6 +14,8 @@
 * num_bill [integer]
 * id [serial]
 * num_po [integer]
+* modifiet
+*datatime
 
 ## Provider (Relation local table)
 * id [serial]
@@ -20,6 +23,8 @@
 * name [varchar]
 * address [varchar]
 * ruc [integer]
+* modifiet
+*datatime
 
 
 ## Login (Relation employee table)
@@ -27,3 +32,5 @@
 * user [varchar]
 * password [password]
 * id [serial]
+* modifiet
+*datatime
