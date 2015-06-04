@@ -1,14 +1,14 @@
 ## Product (Relation local table)
 * name [varchar]
-* id_local [integer]
-* id_order [integer]
+* local_id [integer]
+* order_id [integer]
 * amount [integer]
 * id [serial]
 
 
 ## Purchase_orders
-* id_products [integer]
-* id_provider [integer]
+* products_id [integer]
+* provider_id [integer]
 * date [date]
 * num_bill [integer]
 * id [serial]
@@ -16,14 +16,14 @@
 
 ## Provider (Relation local table)
 * id [serial]
-* id_local [integer]
+* local_id [integer]
 * name [varchar]
 * address [varchar]
 * ruc [integer]
 
 
 ## Login (Relation employee table)
-* id_employee [integer]
+* employee_id [integer]
 * user [varchar]
 * password [password]
 * id [serial]
