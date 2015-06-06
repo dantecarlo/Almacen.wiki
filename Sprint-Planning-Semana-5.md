@@ -1,8 +1,8 @@
 Repartir issues.
 Reuniones programadas.
 
-Martes 25: Revisión de avances y resolución de dudas.
-Jueves 27: Revisión de avances, preparación Sprint, programar tareas para la semana 6.
+Martes 27: Revisión de avances y resolución de dudas.
+Jueves 29: Revisión de avances, preparación Sprint, programar tareas para la semana 6.
 Tareas Programadas
 
 Leer Documentaciòn BootKid y relacionarse con esta herramienta.
