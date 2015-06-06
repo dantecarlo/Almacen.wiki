@@ -1,4 +1,4 @@
-Reorganización del Grupo, repartir issues.
+Repartir issues.
 Reuniones programadas.
 
 Martes 25: Revisión de avances y resolución de dudas.
