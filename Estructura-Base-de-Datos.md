@@ -8,14 +8,14 @@
 * datatime
 
 ## Purchase_orders
-* products_id [integer]
+* product_id [integer]
 * provider_id [integer]
 * date [date]
 * num_bill [integer]
 * id [serial]
 * num_po [integer]
-* modifiet
-* datatime
+* modified [timestamp with time zone]
+* created [timestamp with time zone]
 
 ## Provider (Relation local table)
 * id [serial]
